@@ -1,0 +1,12 @@
+# Literature Review Template
+- **Topic**: [Review Topic]
+- **Search Terms**: [Query strings used in NASA ADS]
+- **Chronological Development**:
+  - **[Year] - [Paper Reference]**: [Major advancement/result]
+- **Key Themes & Concepts**:
+  - **Theme 1: [Name]**: [Synthesis of findings]
+  - **Theme 2: [Name]**: [Synthesis of findings]
+- **Discrepancies & Conflicting Results**:
+  - [Contrast paper A and B on target metrics]
+- **Identified Research Gaps**:
+  - [What is missing from current studies]

@@ -1,0 +1,7 @@
+mcpServers:
+  arxiv-server:
+    args:
+    - path/to/arxiv-server/index.js
+    command: node
+    env:
+      API_TOKEN: NONE_REQUIRED

@@ -1,0 +1,7 @@
+mcpServers:
+  astropy-server:
+    args:
+    - path/to/astropy-server/main.py
+    command: python
+    env:
+      API_TOKEN: NONE_REQUIRED

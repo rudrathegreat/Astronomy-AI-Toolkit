@@ -1,0 +1,7 @@
+mcpServers:
+  ska-server:
+    args:
+    - path/to/ska-server/index.js
+    command: node
+    env:
+      API_TOKEN: NONE_REQUIRED

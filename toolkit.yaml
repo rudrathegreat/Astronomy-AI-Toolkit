@@ -1,0 +1,65 @@
+agents:
+- literature_review_agent
+- proposal_agent
+- observation_planning_agent
+- data_reduction_agent
+- transient_followup_agent
+- research_supervisor_agent
+author: Astronomy AI Collaboration
+description: Research Copilot and AI Skill Pack for Pulsar Astronomers and Astrophysicists.
+license: MIT
+mcps:
+- ads
+- arxiv
+- simbad
+- vizier
+- mast
+- esa_archive
+- nrao
+- ska
+- jpl_horizons
+- fits
+- astropy
+- casa
+- astronomy_notebook
+name: astronomy-ai-toolkit
+skills:
+  inference:
+    bilby:
+    - model_builder
+    - result_interpreter
+    - prior_design
+    - model_comparison
+    emcee:
+    - sampler_design
+    - convergence_analysis
+    - posterior_diagnostics
+    - mcmc_debugger
+    enterprise:
+    - noise_model_builder
+    - pta_model_designer
+    - hypermodel_assistant
+    - result_interpreter
+    - enterprise_debugger
+  literature:
+  - paper_summariser
+  - methodology_extractor
+  - literature_review_builder
+  - paper_comparison
+  - research_gap_analysis
+  software_engineering:
+  - python_analysis_architect
+  - scientific_code_reviewer
+  - performance_optimizer
+  - reproducibility_auditor
+  - testing_assistant
+  - documentation_writer
+  - pipeline_designer
+  - replication_assistant
+  visualisation:
+  - figure_critic
+  - publication_figure_designer
+  - corner_plot_specialist
+  - timing_residual_visualisation
+  - astronomy_style_guide
+version: 1.0.0

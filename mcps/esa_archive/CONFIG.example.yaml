@@ -1,0 +1,7 @@
+mcpServers:
+  esa_archive-server:
+    args:
+    - path/to/esa_archive-server/index.js
+    command: node
+    env:
+      API_TOKEN: NONE_REQUIRED

@@ -1,0 +1,7 @@
+mcpServers:
+  astronomy_notebook-server:
+    args:
+    - path/to/astronomy_notebook-server/main.py
+    command: python
+    env:
+      API_TOKEN: NONE_REQUIRED

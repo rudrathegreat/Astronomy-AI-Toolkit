@@ -1,0 +1,7 @@
+mcpServers:
+  jpl_horizons-server:
+    args:
+    - path/to/jpl_horizons-server/index.js
+    command: node
+    env:
+      API_TOKEN: NONE_REQUIRED

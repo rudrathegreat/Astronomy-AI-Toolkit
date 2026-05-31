@@ -1,0 +1,7 @@
+mcpServers:
+  fits-server:
+    args:
+    - path/to/fits-server/main.py
+    command: python
+    env:
+      API_TOKEN: NONE_REQUIRED

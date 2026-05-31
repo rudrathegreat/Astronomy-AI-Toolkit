@@ -1,0 +1,13 @@
+# Code Review Report
+- **Target File**: `[Path]`
+- **Reviewer**: [Agent Name / Skill Pack]
+- **Style Compliance**: [Ruff / Black comments]
+- **Numerical Precision Warnings**:
+  - [Check float32 vs float64 usage in timing coordinates]
+- **Astropy Unit Integrity**:
+  - [Verify unit conversions, e.g. Hz to rad/s or pc/cm3]
+- **Performance Bottlenecks**:
+  - [Identify slow loops that could be vectorized or JIT-compiled]
+- **Corrective Code Recommendations**:
+  - **Current**: `[Old code]`
+  - **Proposed**: `[New code]`

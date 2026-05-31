@@ -1,0 +1,7 @@
+mcpServers:
+  mast-server:
+    args:
+    - path/to/mast-server/index.js
+    command: node
+    env:
+      API_TOKEN: YOUR_SECRET_TOKEN_HERE

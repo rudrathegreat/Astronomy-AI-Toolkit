@@ -1,0 +1,7 @@
+mcpServers:
+  simbad-server:
+    args:
+    - path/to/simbad-server/index.js
+    command: node
+    env:
+      API_TOKEN: YOUR_SECRET_TOKEN_HERE

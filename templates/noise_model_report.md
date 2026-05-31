@@ -1,0 +1,14 @@
+# PTA Noise Model Report
+- **Analysis Date**: [Date]
+- **Pulsar Name / Array**: [Name]
+- **Software Used**: [Enterprise vX.X, Enterprise Extensions]
+- **White Noise Model**:
+  - EFAC: [Value]
+  - EQUAD: [Value]
+- **Red Noise Posterior Estimation**:
+  - Median Red Noise Amplitude ($\log_{10} A_{\text{red}}$): [Value]
+  - Spectral Index ($\gamma$): [Value]
+- **Model Comparison Results**:
+  - Model 0 (White Noise Only) $\ln Z$: [Value]
+  - Model 1 (White + Red Noise) $\ln Z$: [Value]
+  - $\ln$ Bayes Factor: [Value]

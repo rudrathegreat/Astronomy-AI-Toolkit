@@ -1,0 +1,19 @@
+{
+  "name": "astronomy-ai-toolkit",
+  "displayName": "Astronomy AI Toolkit",
+  "description": "The most comprehensive astronomy toolkit for Claude Code",
+  "owner": {
+    "name": "Rudra Sekhri"
+  },
+  "repository": "https://github.com/rohitg00/astronomy-ai-toolkit",
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "categories": [
+    "agents",
+    "skills",
+    "hooks",
+    "rules",
+    "workflows",
+    "templates"
+  ]
+}

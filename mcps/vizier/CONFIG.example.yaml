@@ -1,0 +1,7 @@
+mcpServers:
+  vizier-server:
+    args:
+    - path/to/vizier-server/index.js
+    command: node
+    env:
+      API_TOKEN: NONE_REQUIRED

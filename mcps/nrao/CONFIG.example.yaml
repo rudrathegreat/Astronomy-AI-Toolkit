@@ -1,0 +1,7 @@
+mcpServers:
+  nrao-server:
+    args:
+    - path/to/nrao-server/index.js
+    command: node
+    env:
+      API_TOKEN: NONE_REQUIRED

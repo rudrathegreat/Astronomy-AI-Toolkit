@@ -1,0 +1,7 @@
+mcpServers:
+  ads-server:
+    args:
+    - path/to/ads-server/index.js
+    command: node
+    env:
+      API_TOKEN: YOUR_SECRET_TOKEN_HERE
