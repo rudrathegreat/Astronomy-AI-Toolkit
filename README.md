@@ -2,13 +2,13 @@
 
 An advanced, production-grade AI agent skill pack, custom agent directory, and Model Context Protocol (MCP) specification framework designed for astronomical research, literature synthesis, and statistical inference workflows. 
 
-This toolkit is optimized for pulsar astronomy, pulsar timing array (PTA) noise modeling, Bayesian parameter estimation, and reproducible scientific computing. It is designed to act as a **Research Copilot for Pulsar Astronomers**, installable into AI assistants such as Claude Code, Cursor, Cline, Roo Code, and other MCP-enabled LLM environments.
+This toolkit is currently optimised for pulsar astronomy, pulsar timing array (PTA) noise modeling, Bayesian parameter estimation, and reproducible scientific computing. It is designed to act as a **Research Copilot for Pulsar Astronomers**, installable into AI assistants such as Claude Code, Cursor, Cline, Roo Code, and other MCP-enabled LLM environments.
 
 ```mermaid
 graph TD
     User([Astronomer / User]) -->|Interacts with| Agent[Custom Astronomy Agent]
     Agent -->|Orchestrates| Workflows[Research Workflows]
-    Agent -->|Invokes| Skills[Specialized AI Skills]
+    Agent -->|Invokes| Skills[Specialised AI Skills]
     Agent -->|Accesses Data & Tools via| MCP[Model Context Protocol Servers]
     
     subgraph Skills Directory
@@ -28,7 +28,7 @@ graph TD
 
 ## Supported AI Systems & Integration
 - **Claude Code**: Full support for skills, workflows, and agents. Configured via the `.claude-plugin/` metadata files.
-- **MCP Clients (Cursor, Cline, Roo Code)**: Integrates the MCP specifications defined under `mcps/` to enable secure data retrieval and computation.
+- **MCP Clients (Cursor, Cline, Roo Code) (currently in progress)**: Integrates the MCP specifications defined under `mcps/` to enable secure data retrieval and computation.
 - **Open WebUI**: Importable JSON prompts and agents using templates and system prompts.
 
 ## Installation
@@ -49,6 +49,7 @@ cp -r astronomy-ai-toolkit/.claude-plugin ~/.claude-plugin
 - `.claude-plugin/`: Integration metadata (`marketplace.json`, `plugin.json`) for agent clients.
 
 ## Roadmap
-- [ ] Implement full Python server backends for the Astropy and FITS MCP specifications.
-- [ ] Add support for Pint-based pulsar timing analysis verification scripts.
-- [ ] Integrate automatic citation generation using the NASA ADS MCP.
+- [] Fix MCP Folder to ensure consistent format
+- [] Fix examples folder to ensure examples meet expected formats used
+- [] Make sure workflow folder meet expected formats used
+- [] Add more Python-related skills
