@@ -1,3 +1,8 @@
+---
+name: methodology-extractor
+description: Extract datasets, pipelines, model parameterizations, equations, and assumptions from astronomy papers.
+---
+
 # Skill: Methodology Extractor
 ## Category: Literature
 

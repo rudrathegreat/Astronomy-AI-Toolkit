@@ -1,3 +1,8 @@
+---
+name: emcee-posterior-diagnostics
+description: Analyze posterior distributions, credible intervals, correlations, and diagnostic summaries from emcee chains.
+---
+
 # Skill: emcee Posterior Diagnostician
 ## Category: Inference
 

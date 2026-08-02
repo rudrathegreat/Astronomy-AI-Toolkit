@@ -1,8 +1,8 @@
 ---
-name: research_supervisor_agent
+name: research-supervisor-agent
 description: High-level coordinator that supervises other agents, plans complex analyses, and reviews final reports.
-tools: ["Read", "Write", "Glob", "Grep"]
-model: claude-3-5-sonnet
+tools: ["Agent", "Read", "Write", "Glob", "Grep"]
+model: sonnet
 ---
 
 # Agent: Research Supervisor Agent

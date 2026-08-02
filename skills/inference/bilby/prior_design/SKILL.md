@@ -1,3 +1,8 @@
+---
+name: bilby-prior-design
+description: Design, evaluate, and implement prior probability distributions for astronomical inference with Bilby.
+---
+
 # Skill: bilby Prior Designer
 ## Category: Inference
 

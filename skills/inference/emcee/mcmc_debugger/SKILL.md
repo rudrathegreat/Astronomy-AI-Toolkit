@@ -1,3 +1,8 @@
+---
+name: emcee-mcmc-debugger
+description: Diagnose and fix MCMC likelihood, prior, initialization, NaN, and sampling failures.
+---
+
 # Skill: MCMC Debugger
 ## Category: Inference
 

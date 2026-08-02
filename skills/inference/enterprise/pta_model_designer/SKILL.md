@@ -1,3 +1,8 @@
+---
+name: enterprise-pta-model-designer
+description: Design Enterprise PTA models with spatial correlations and gravitational-wave background components.
+---
+
 # Skill: PTA Model Designer
 ## Category: Inference
 

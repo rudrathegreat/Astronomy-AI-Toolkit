@@ -1,3 +1,8 @@
+---
+name: documentation-writer
+description: Write scientific Python documentation, docstrings, READMEs, and reference material.
+---
+
 # Skill: Documentation Writer
 ## Category: Software_engineering
 

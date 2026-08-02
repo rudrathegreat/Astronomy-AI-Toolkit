@@ -1,3 +1,8 @@
+---
+name: publication-figure-designer
+description: Create publication-quality scientific figure layouts, styles, and plotting templates.
+---
+
 # Skill: Publication Figure Designer
 ## Category: Visualisation
 

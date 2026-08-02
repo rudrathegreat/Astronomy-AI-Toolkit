@@ -1,3 +1,8 @@
+---
+name: bilby-result-interpreter
+description: Interpret Bilby result files, Bayes factors, evidence values, and posterior parameter bounds.
+---
+
 # Skill: bilby Result Interpreter
 ## Category: Inference
 

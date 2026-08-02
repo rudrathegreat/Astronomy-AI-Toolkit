@@ -1,3 +1,8 @@
+---
+name: bilby-model-comparison
+description: Compare physical models fitted with Bilby using Bayesian evidence and posterior statistics.
+---
+
 # Skill: bilby Model Comparison Specialist
 ## Category: Inference
 

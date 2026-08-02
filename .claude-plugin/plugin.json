@@ -1,7 +1,54 @@
 {
-  "name": "Astronomy AI Toolkit",
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "astronomy-ai-toolkit",
+  "displayName": "Astronomy AI Toolkit",
   "version": "1.0.0",
-  "description": "The most comprehensive astronomy toolkit for Claude Code",
-  "author": "Rudra Sekhri",
-  "license": "Apache-2.0"
+  "description": "Specialized skills and research agents for astronomy literature, inference, visualization, and scientific software engineering.",
+  "author": {
+    "name": "Rudra Sekhri",
+    "url": "https://github.com/rudrathegreat"
+  },
+  "homepage": "https://github.com/rudrathegreat/Astronomy-AI-Toolkit",
+  "repository": "https://github.com/rudrathegreat/Astronomy-AI-Toolkit",
+  "license": "Apache-2.0",
+  "keywords": [
+    "astronomy",
+    "astrophysics",
+    "pulsars",
+    "scientific-computing",
+    "bayesian-inference"
+  ],
+  "skills": [
+    "./skills/inference/bilby/model_builder",
+    "./skills/inference/bilby/model_comparison",
+    "./skills/inference/bilby/prior_design",
+    "./skills/inference/bilby/result_interpreter",
+    "./skills/inference/emcee/convergence_analysis",
+    "./skills/inference/emcee/mcmc_debugger",
+    "./skills/inference/emcee/posterior_diagnostics",
+    "./skills/inference/emcee/sampler_design",
+    "./skills/inference/enterprise/enterprise_debugger",
+    "./skills/inference/enterprise/hypermodel_assistant",
+    "./skills/inference/enterprise/noise_model_builder",
+    "./skills/inference/enterprise/pta_model_designer",
+    "./skills/inference/enterprise/result_interpreter",
+    "./skills/literature/literature_review_builder",
+    "./skills/literature/methodology_extractor",
+    "./skills/literature/paper_comparison",
+    "./skills/literature/paper_summariser",
+    "./skills/literature/research_gap_analysis",
+    "./skills/software_engineering/documentation_writer",
+    "./skills/software_engineering/performance_optimizer",
+    "./skills/software_engineering/pipeline_designer",
+    "./skills/software_engineering/python_analysis_architect",
+    "./skills/software_engineering/replication_assistant",
+    "./skills/software_engineering/reproducibility_auditor",
+    "./skills/software_engineering/scientific_code_reviewer",
+    "./skills/software_engineering/testing_assistant",
+    "./skills/visualisation/astronomy_style_guide",
+    "./skills/visualisation/corner_plot_specialist",
+    "./skills/visualisation/figure_critic",
+    "./skills/visualisation/publication_figure_designer",
+    "./skills/visualisation/timing_residual_visualisation"
+  ]
 }

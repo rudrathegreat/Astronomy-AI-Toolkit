@@ -1,3 +1,8 @@
+---
+name: pipeline-designer
+description: Design reproducible scientific data-processing, modeling, and visualization pipelines.
+---
+
 # Skill: Pipeline Designer
 ## Category: Software_engineering
 

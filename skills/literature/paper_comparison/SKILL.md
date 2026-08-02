@@ -1,3 +1,8 @@
+---
+name: paper-comparison
+description: Compare astronomy papers across datasets, methods, assumptions, measurements, and conclusions.
+---
+
 # Skill: Paper Comparison Specialist
 ## Category: Literature
 

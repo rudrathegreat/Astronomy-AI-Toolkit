@@ -1,3 +1,8 @@
+---
+name: enterprise-result-interpreter
+description: Interpret Enterprise chains, parameter constraints, Bayes factors, and gravitational-wave background limits.
+---
+
 # Skill: Enterprise Result Interpreter
 ## Category: Inference
 

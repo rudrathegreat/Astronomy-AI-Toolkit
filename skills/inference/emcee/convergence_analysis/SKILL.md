@@ -1,3 +1,8 @@
+---
+name: emcee-convergence-analysis
+description: Diagnose emcee chain convergence using autocorrelation, acceptance fractions, and stability checks.
+---
+
 # Skill: emcee Convergence Analyst
 ## Category: Inference
 

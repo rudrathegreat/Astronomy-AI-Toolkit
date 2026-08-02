@@ -1,3 +1,8 @@
+---
+name: literature-review-builder
+description: Synthesize astronomy papers into a structured literature review with themes, evidence, and open questions.
+---
+
 # Skill: Literature Review Builder
 ## Category: Literature
 

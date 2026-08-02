@@ -1,3 +1,8 @@
+---
+name: testing-assistant
+description: Design pytest suites for scientific calculations, numerical edge cases, and regression protection.
+---
+
 # Skill: Testing Assistant
 ## Category: Software_engineering
 

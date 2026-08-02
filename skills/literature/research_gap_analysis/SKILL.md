@@ -1,3 +1,8 @@
+---
+name: research-gap-analysis
+description: Identify unresolved questions, inconsistent measurements, and promising research gaps in astronomy literature.
+---
+
 # Skill: Research Gap Analyst
 ## Category: Literature
 

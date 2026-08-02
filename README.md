@@ -1,8 +1,8 @@
 # Astronomy AI Toolkit
 
-An advanced, production-grade AI agent skill pack, custom agent directory, and Model Context Protocol (MCP) specification framework designed for astronomical research, literature synthesis, and statistical inference workflows. 
+An installable Claude Code plugin containing astronomy research skills, custom agents, reusable workflows, and a Model Context Protocol (MCP) specification framework.
 
-This toolkit is currently optimised for pulsar astronomy, pulsar timing array (PTA) noise modeling, Bayesian parameter estimation, and reproducible scientific computing. It is designed to act as a **Research Copilot for Pulsar Astronomers**, installable into AI assistants such as Claude Code, Cursor, Cline, Roo Code, and other MCP-enabled LLM environments.
+The toolkit is currently optimized for pulsar astronomy, pulsar timing array (PTA) noise modelling, Bayesian parameter estimation, scientific visualization, and reproducible computing. The current distribution target is **Claude Code**. Support for other plugin systems will be developed separately after the Claude plugin is stable.
 
 ```mermaid
 graph TD
@@ -27,29 +27,53 @@ graph TD
 ```
 
 ## Supported AI Systems & Integration
-- **Claude Code**: Full support for skills, workflows, and agents. Configured via the `.claude-plugin/` metadata files.
-- **MCP Clients (Cursor, Cline, Roo Code) (currently in progress)**: Integrates the MCP specifications defined under `mcps/` to enable secure data retrieval and computation.
-- **Open WebUI**: Importable JSON prompts and agents using templates and system prompts.
+- **Claude Code**: Current supported target. Skills and research agents are packaged through `.claude-plugin/`.
+- **MCP connectors**: Design specifications exist under `mcps/`, but runnable servers are not bundled yet.
+- **Codex and other clients**: Deferred until the Claude plugin and its MCP servers are stable.
 
 ## Installation
-To load these skills and configurations into your Claude Code environment, clone this repository and configure your assistant path:
+
+Add this repository as a Claude Code marketplace and install the plugin:
+
 ```bash
-git clone https://github.com/astronomy-collaboration/astronomy-ai-toolkit.git
-# Link the plugin configuration
-cp -r astronomy-ai-toolkit/.claude-plugin ~/.claude-plugin
+claude plugin marketplace add rudrathegreat/Astronomy-AI-Toolkit
+claude plugin install astronomy-ai-toolkit@astronomy-ai-toolkit
+```
+
+Inside an active Claude Code session, run `/reload-plugins`. Skills are available under the `astronomy-ai-toolkit:` namespace, for example:
+
+```text
+/astronomy-ai-toolkit:paper-summariser
+/astronomy-ai-toolkit:scientific-code-reviewer
+```
+
+For local development without installing from the marketplace:
+
+```bash
+claude --plugin-dir .
+```
+
+Validate the plugin before publishing changes:
+
+```bash
+claude plugin validate .claude-plugin/plugin.json --strict
+claude plugin validate . --strict
 ```
 
 ## Directory Structure
 - `skills/`: The core system prompts and skill manuals for 31 specific capabilities.
 - `agents/`: Orchestrator agent definitions (literature, proposals, observation planning, data reduction, transients, supervisor).
-- `mcps/`: Architectural specifications and tool schemas for 13 astronomy-related Model Context Protocol servers.
+- `mcps/`: Design specifications and draft tool schemas for 13 planned astronomy-related MCP integrations.
 - `workflows/`: Reusable multi-step execution plans for complex research tasks.
 - `templates/`: Markdown templates for reports, checklists, and summary logs.
 - `examples/`: Step-by-step guides using real pulsar astronomy scenarios and mathematics.
-- `.claude-plugin/`: Integration metadata (`marketplace.json`, `plugin.json`) for agent clients.
+- `.claude-plugin/`: Claude Code plugin manifest and single-plugin marketplace catalog.
 
 ## Roadmap
-- [] Fix MCP Folder to ensure consistent format
-- [] Fix examples folder to ensure examples meet expected formats used
-- [] Make sure workflow folder meet expected formats used
-- [] Add more Python-related skills
+
+- [x] Package the repository as a valid Claude Code plugin and marketplace.
+- [x] Add Claude-compatible metadata to bundled skills and agents.
+- [ ] Implement and test the first runnable MCP server.
+- [ ] Replace placeholder MCP configs with plugin-bundled `.mcp.json` entries.
+- [ ] Normalize examples and workflows around invokable Claude skills.
+- [ ] Add a separate Codex distribution after the Claude release is stable.

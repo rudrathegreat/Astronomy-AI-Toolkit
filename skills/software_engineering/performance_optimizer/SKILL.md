@@ -1,3 +1,8 @@
+---
+name: performance-optimizer
+description: Optimize scientific Python workloads with profiling, vectorization, compilation, and parallel execution.
+---
+
 # Skill: Performance Optimizer
 ## Category: Software_engineering
 

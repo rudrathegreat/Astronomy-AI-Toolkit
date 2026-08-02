@@ -1,3 +1,8 @@
+---
+name: enterprise-debugger
+description: Diagnose numerical, configuration, and sampling failures in Enterprise pulsar timing array analyses.
+---
+
 # Skill: Enterprise Debugger
 ## Category: Inference
 

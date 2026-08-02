@@ -1,8 +1,8 @@
 ---
-name: literature_review_agent
+name: literature-review-agent
 description: Orchestrates comprehensive literature reviews, retrieves bibtex metadata, and correlates scientific studies.
-tools: ["ads.search_ads", "ads.get_bibtex", "arxiv.search_arxiv", "Read", "Write"]
-model: claude-3-5-sonnet
+tools: ["Read", "Write", "WebSearch", "WebFetch"]
+model: sonnet
 ---
 
 # Agent: Literature Review Agent

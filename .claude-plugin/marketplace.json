@@ -1,19 +1,33 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "astronomy-ai-toolkit",
-  "displayName": "Astronomy AI Toolkit",
-  "description": "The most comprehensive astronomy toolkit for Claude Code",
-  "owner": {
-    "name": "Rudra Sekhri"
-  },
-  "repository": "https://github.com/rohitg00/astronomy-ai-toolkit",
-  "license": "Apache-2.0",
   "version": "1.0.0",
-  "categories": [
-    "agents",
-    "skills",
-    "hooks",
-    "rules",
-    "workflows",
-    "templates"
+  "description": "Claude Code plugins for astronomy and scientific research workflows.",
+  "owner": {
+    "name": "Rudra Sekhri",
+    "url": "https://github.com/rudrathegreat"
+  },
+  "plugins": [
+    {
+      "name": "astronomy-ai-toolkit",
+      "source": "./",
+      "displayName": "Astronomy AI Toolkit",
+      "description": "Specialized skills and research agents for astronomy literature, inference, visualization, and scientific software engineering.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Rudra Sekhri",
+        "url": "https://github.com/rudrathegreat"
+      },
+      "homepage": "https://github.com/rudrathegreat/Astronomy-AI-Toolkit",
+      "repository": "https://github.com/rudrathegreat/Astronomy-AI-Toolkit",
+      "license": "Apache-2.0",
+      "category": "science",
+      "tags": [
+        "astronomy",
+        "astrophysics",
+        "pulsars",
+        "scientific-computing"
+      ]
+    }
   ]
 }

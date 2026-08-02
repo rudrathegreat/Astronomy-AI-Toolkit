@@ -1,3 +1,8 @@
+---
+name: corner-plot-specialist
+description: Design and customize publication-quality corner plots for posterior samples and correlations.
+---
+
 # Skill: Corner Plot Specialist
 ## Category: Visualisation
 

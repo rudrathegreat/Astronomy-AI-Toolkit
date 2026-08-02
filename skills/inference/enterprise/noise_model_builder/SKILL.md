@@ -1,3 +1,8 @@
+---
+name: enterprise-noise-model-builder
+description: Build white, red, dispersion-measure, and common noise models for pulsar timing arrays with Enterprise.
+---
+
 # Skill: Enterprise Noise Model Builder
 ## Category: Inference
 

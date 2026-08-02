@@ -1,8 +1,8 @@
 ---
-name: transient_followup_agent
+name: transient-followup-agent
 description: Coordinates rapid response observation plans and target alerts for transient events like FRBs and pulsar glitches.
-tools: ["simbad.query_object", "astropy.convert_time", "Read", "Write"]
-model: claude-3-5-sonnet
+tools: ["Read", "Write", "WebSearch", "WebFetch"]
+model: sonnet
 ---
 
 # Agent: Transient Followup Agent

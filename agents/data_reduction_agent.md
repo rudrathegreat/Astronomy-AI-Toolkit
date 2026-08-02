@@ -1,8 +1,8 @@
 ---
-name: data_reduction_agent
+name: data-reduction-agent
 description: Monitors and debugs pipelines for radio pulsar data folding, dedispersion, and RFI mitigation.
-tools: ["fits.inspect_fits_header", "casa.run_casa_task", "Read", "Write"]
-model: claude-3-5-sonnet
+tools: ["Read", "Write"]
+model: sonnet
 ---
 
 # Agent: Data Reduction Agent

@@ -1,3 +1,8 @@
+---
+name: enterprise-hypermodel-assistant
+description: Configure and troubleshoot Enterprise hypermodels for Bayesian model selection and trans-dimensional sampling.
+---
+
 # Skill: Enterprise Hypermodel Assistant
 ## Category: Inference
 

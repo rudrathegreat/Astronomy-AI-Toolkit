@@ -1,3 +1,8 @@
+---
+name: paper-summariser
+description: Summarize astronomy papers with emphasis on observations, instruments, methods, and physical parameters.
+---
+
 # Skill: Astronomy Paper Summariser
 ## Category: Literature
 

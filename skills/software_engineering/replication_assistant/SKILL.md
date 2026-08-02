@@ -1,3 +1,8 @@
+---
+name: replication-assistant
+description: Translate published scientific methods and equations into a reproducible implementation plan and code.
+---
+
 # Skill: Replication Assistant
 ## Category: Software_engineering
 

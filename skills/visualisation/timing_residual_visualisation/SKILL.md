@@ -1,3 +1,8 @@
+---
+name: timing-residual-visualisation
+description: Visualize pulsar timing residuals against time, frequency, or orbital phase for analysis and publication.
+---
+
 # Skill: Timing Residual Visualiser
 ## Category: Visualisation
 

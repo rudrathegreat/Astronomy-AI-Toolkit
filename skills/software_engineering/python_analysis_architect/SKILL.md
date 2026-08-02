@@ -1,3 +1,8 @@
+---
+name: python-analysis-architect
+description: Structure maintainable Python analysis packages and research codebases for astronomy projects.
+---
+
 # Skill: Python Analysis Architect
 ## Category: Software_engineering
 

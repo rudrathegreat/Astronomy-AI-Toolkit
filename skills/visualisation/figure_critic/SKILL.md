@@ -1,3 +1,8 @@
+---
+name: figure-critic
+description: Critique astronomy figures for clarity, accessibility, correctness, and publication readiness.
+---
+
 # Skill: Figure Critic
 ## Category: Visualisation
 

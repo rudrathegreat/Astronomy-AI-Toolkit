@@ -1,3 +1,8 @@
+---
+name: bilby-model-builder
+description: Construct Bayesian likelihoods, priors, and model classes with Bilby for astronomical observations.
+---
+
 # Skill: bilby Model Builder
 ## Category: Inference
 

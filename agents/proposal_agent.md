@@ -1,8 +1,8 @@
 ---
-name: proposal_agent
+name: proposal-agent
 description: Assists in drafting telescope observing proposals and research grants, matching targets with observatory capabilities.
-tools: ["simbad.query_object", "vizier.query_catalog", "Read", "Write"]
-model: claude-3-5-sonnet
+tools: ["Read", "Write", "WebSearch", "WebFetch"]
+model: sonnet
 ---
 
 # Agent: Proposal Preparation Agent

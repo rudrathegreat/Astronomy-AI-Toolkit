@@ -1,8 +1,8 @@
 ---
-name: observation_planning_agent
+name: observation-planning-agent
 description: Calculates sky visibility, coordinates ephemerides, and structures schedule blocks for observatories.
-tools: ["jpl_horizons.get_ephemeris", "astropy.convert_coords", "Read"]
-model: claude-3-5-sonnet
+tools: ["Read", "WebSearch", "WebFetch"]
+model: sonnet
 ---
 
 # Agent: Observation Planning Agent

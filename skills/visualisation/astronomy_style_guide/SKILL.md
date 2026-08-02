@@ -1,3 +1,8 @@
+---
+name: astronomy-style-guide
+description: Apply astronomy journal conventions and accessibility standards to scientific figures.
+---
+
 # Skill: Astronomy Style Guide
 ## Category: Visualisation
 

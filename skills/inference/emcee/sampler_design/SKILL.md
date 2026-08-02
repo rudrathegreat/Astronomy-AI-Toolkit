@@ -1,3 +1,8 @@
+---
+name: emcee-sampler-design
+description: Design robust emcee samplers, probability functions, initialization strategies, and production runs.
+---
+
 # Skill: emcee Sampler Designer
 ## Category: Inference
 

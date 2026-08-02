@@ -1,3 +1,8 @@
+---
+name: reproducibility-auditor
+description: Audit scientific analyses for deterministic environments, provenance, repeatability, and complete documentation.
+---
+
 # Skill: Reproducibility Auditor
 ## Category: Software_engineering
 

@@ -1,3 +1,8 @@
+---
+name: scientific-code-reviewer
+description: Review scientific Python for numerical correctness, units, precision, robustness, and maintainability.
+---
+
 # Skill: Scientific Code Reviewer
 ## Category: Software_engineering
 
