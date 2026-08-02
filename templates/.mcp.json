@@ -1,0 +1,118 @@
+{
+  "mcpServers": {
+    "ads": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_NODE:-node}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/ads/server/index.js"
+      ],
+      "env": {
+        "ADS_API_TOKEN": "${ADS_API_TOKEN:-}"
+      }
+    },
+    "arxiv": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_NODE:-node}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/arxiv/server/index.js"
+      ]
+    },
+    "astronomy-notebook": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_PYTHON:-python}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/astronomy_notebook/server/main.py"
+      ],
+      "env": {
+        "ASTRONOMY_DATA_ROOT": "${CLAUDE_PROJECT_DIR}"
+      }
+    },
+    "astropy": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_PYTHON:-python}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/astropy/server/main.py"
+      ]
+    },
+    "casa": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_NODE:-node}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/casa/server/index.js"
+      ],
+      "env": {
+        "CASA_PATH": "${CASA_PATH:-}"
+      }
+    },
+    "esa-archive": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_NODE:-node}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/esa_archive/server/index.js"
+      ]
+    },
+    "fits": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_PYTHON:-python}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/fits/server/main.py"
+      ],
+      "env": {
+        "ASTRONOMY_DATA_ROOT": "${CLAUDE_PROJECT_DIR}"
+      }
+    },
+    "jpl-horizons": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_NODE:-node}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/jpl_horizons/server/index.js"
+      ]
+    },
+    "mast": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_NODE:-node}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/mast/server/index.js"
+      ],
+      "env": {
+        "MAST_API_TOKEN": "${MAST_API_TOKEN:-}"
+      }
+    },
+    "nrao": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_NODE:-node}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/nrao/server/index.js"
+      ],
+      "env": {
+        "NRAO_USER": "${NRAO_USER:-}",
+        "NRAO_PASS": "${NRAO_PASS:-}"
+      }
+    },
+    "simbad": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_NODE:-node}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/simbad/server/index.js"
+      ]
+    },
+    "ska": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_NODE:-node}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/ska/server/index.js"
+      ],
+      "env": {
+        "SKA_CLIENT_ID": "${SKA_CLIENT_ID:-}",
+        "SKA_CLIENT_SECRET": "${SKA_CLIENT_SECRET:-}"
+      }
+    },
+    "vizier": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_NODE:-node}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcps/vizier/server/index.js"
+      ]
+    }
+  }
+}

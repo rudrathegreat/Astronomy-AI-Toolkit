@@ -66,6 +66,7 @@ claude plugin validate . --strict
 - `mcps/`: Design specifications and draft tool schemas for 13 planned astronomy-related MCP integrations.
 - `workflows/`: Reusable multi-step execution plans for complex research tasks.
 - `templates/`: Markdown templates for reports, checklists, and summary logs.
+- `templates/.mcp.json`: Consolidated template for all planned Claude MCP server entries.
 - `examples/`: Step-by-step guides using real pulsar astronomy scenarios and mathematics.
 - `.claude-plugin/`: Claude Code plugin manifest and single-plugin marketplace catalog.
 
@@ -74,6 +75,6 @@ claude plugin validate . --strict
 - [x] Package the repository as a valid Claude Code plugin and marketplace.
 - [x] Add Claude-compatible metadata to bundled skills and agents.
 - [ ] Implement and test the first runnable MCP server.
-- [ ] Replace placeholder MCP configs with plugin-bundled `.mcp.json` entries.
+- [ ] Promote `templates/.mcp.json` to the plugin root after its server entrypoints are runnable.
 - [ ] Normalize examples and workflows around invokable Claude skills.
 - [ ] Add a separate Codex distribution after the Claude release is stable.
