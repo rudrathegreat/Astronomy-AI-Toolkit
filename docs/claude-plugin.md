@@ -8,8 +8,8 @@ This repository is both the plugin source and a single-plugin Claude Code market
 - `.claude-plugin/marketplace.json` exposes the repository root as the `astronomy-ai-toolkit` plugin.
 - `skills/` contains model-invoked research capabilities.
 - `agents/` contains specialized Claude Code subagents.
-- `mcps/` currently contains design documents only. It is not advertised as a plugin MCP component until runnable servers exist.
-- `templates/.mcp.json` is the single consolidated configuration template for all planned servers.
+- `mcps/` contains design documents for planned first-party integrations; these are not executable server implementations.
+- `.mcp.json` launches pinned external servers that cover the toolkit's current literature, catalogue, ephemeris, and notebook workflows.
 
 ## Local development
 
@@ -39,18 +39,16 @@ The plugin source in `marketplace.json` is `./`, so installation copies this rep
 
 ## MCP integration rule
 
-Do not add `mcpServers` to `plugin.json` and do not copy the template to the plugin root until its commands point to runnable, tested servers. Draft files under `mcps/` are interface proposals, not MCP server implementations.
+The root `.mcp.json` must contain runnable entries only. Draft files under `mcps/` are interface proposals, not MCP server implementations, and must not be referenced until their entrypoints exist and pass contract tests.
 
-The template uses `${CLAUDE_PLUGIN_ROOT}` for installed server paths, `${CLAUDE_PROJECT_DIR}` for project-local data roots, and environment expansion for credentials. Empty defaults keep optional credentials from making the entire JSON file fail to parse.
+External Python servers run through `uvx` in isolated environments. Pin PyPI packages to an exact version and Git dependencies to a full commit hash. Before updating a pin, review the upstream source and metadata, verify its executable entrypoint, validate the JSON, and smoke-test the server with an MCP client. `${ASTRONOMY_MCP_UVX}` may override the `uvx` executable path, while credential and connection settings use environment expansion with empty or local defaults.
 
-When the first server is ready:
+When a bundled server is ready:
 
 1. Add its executable beneath the plugin root or publish a reproducible runtime package.
 2. Reference bundled files with `${CLAUDE_PLUGIN_ROOT}`.
 3. Reference persistent environments or caches with `${CLAUDE_PLUGIN_DATA}`.
-4. Update the corresponding entry in `templates/.mcp.json`.
-5. Once every enabled entry is runnable, copy the template to the root `.mcp.json` and declare it from `plugin.json` if explicit declaration is desired.
-6. Run the server contract tests, validate both manifests, and perform a local `claude --plugin-dir .` smoke test.
-7. Confirm the server and its tools appear in `/mcp` before adding another provider.
+4. Run the server contract tests, validate both manifests, and perform a local `claude --plugin-dir .` smoke test.
+5. Confirm the server and its tools appear in `/mcp` before adding another provider.
 
 Never commit credentials. Plugin MCP entries should expand user-provided environment variables such as `${ADS_API_TOKEN}` at runtime.

@@ -1,0 +1,55 @@
+{
+  "mcpServers": {
+    "ads": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_UVX:-uvx}",
+      "args": [
+        "--from",
+        "git+https://github.com/cbyrohl/mcp-server-ads@6386e540caa67bc1d9e5b41c40f8a6acfec2f3a8",
+        "mcp-server-ads"
+      ],
+      "env": {
+        "ADS_API_TOKEN": "${ADS_API_TOKEN:-}"
+      }
+    },
+    "arxiv": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_UVX:-uvx}",
+      "args": [
+        "--from",
+        "arxiv-mcp-server==0.5.0",
+        "--with",
+        "mcp==1.29.0",
+        "arxiv-mcp-server"
+      ]
+    },
+    "astronomy-catalogs": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_UVX:-uvx}",
+      "args": [
+        "--from",
+        "astronomy-mcp==0.1.4",
+        "--with",
+        "mcp==1.29.0",
+        "astronomy-mcp"
+      ],
+      "env": {
+        "TNS_API_KEY": "${TNS_API_KEY:-}"
+      }
+    },
+    "jupyter": {
+      "type": "stdio",
+      "command": "${ASTRONOMY_MCP_UVX:-uvx}",
+      "args": [
+        "--from",
+        "jupyter-mcp-server==1.2.0",
+        "jupyter-mcp-server"
+      ],
+      "env": {
+        "JUPYTER_URL": "${JUPYTER_URL:-http://localhost:8888}",
+        "JUPYTER_TOKEN": "${JUPYTER_TOKEN:-}",
+        "ALLOW_IMG_OUTPUT": "${ALLOW_IMG_OUTPUT:-true}"
+      }
+    }
+  }
+}

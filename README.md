@@ -28,7 +28,7 @@ graph TD
 
 ## Supported AI Systems & Integration
 - **Claude Code**: Current supported target. Skills and research agents are packaged through `.claude-plugin/`.
-- **MCP connectors**: Design specifications exist under `mcps/`, but runnable servers are not bundled yet.
+- **MCP connectors**: `.mcp.json` launches pinned external servers for ADS, arXiv, astronomy catalogues, and Jupyter. The interface proposals under `mcps/` remain design documents rather than bundled implementations.
 - **Codex and other clients**: Deferred until the Claude plugin and its MCP servers are stable.
 
 ## Installation
@@ -60,13 +60,27 @@ claude plugin validate .claude-plugin/plugin.json --strict
 claude plugin validate . --strict
 ```
 
+## MCP Connectors
+
+The root `.mcp.json` uses [`uv`](https://docs.astral.sh/uv/getting-started/installation/) to download each server into an isolated environment on first use. Install `uv` before loading the plugin; set `ASTRONOMY_MCP_UVX` only when `uvx` is not on `PATH`.
+
+| Server | Research use | Setup |
+| --- | --- | --- |
+| [`ads`](https://github.com/cbyrohl/mcp-server-ads) | ADS literature search, citations, metrics, and bibliography export | Set `ADS_API_TOKEN` from [ADS API settings](https://ui.adsabs.harvard.edu/user/settings/token). |
+| [`arxiv`](https://github.com/blazickjp/arxiv-mcp-server) | Search, download, and read arXiv papers | No credentials required. Downloaded papers use the server's user-level storage directory. |
+| [`astronomy-catalogs`](https://pypi.org/project/astronomy-mcp/) | SIMBAD, VizieR, JPL Horizons, NED, Gaia, TNS, cone searches, and visibility checks | Most tools need no credentials; set `TNS_API_KEY` to use authenticated TNS queries. This is a small community package, so verify important results against the source catalogue. |
+| [`jupyter`](https://github.com/datalayer/jupyter-mcp-server) | Inspect and execute research notebooks in an existing Jupyter session | Start Jupyter, then set `JUPYTER_URL` and `JUPYTER_TOKEN`. Defaults are `http://localhost:8888` and an empty token. |
+
+Package versions and the ADS Git revision are pinned in `.mcp.json` so an update cannot silently change the tools users run. The arXiv and astronomy-catalog launchers also pin `mcp==1.29.0` because their current releases are incompatible with the MCP Python SDK 2.x. Review upstream releases before changing those pins. Content returned by papers, catalogues, and notebooks is external input; do not treat embedded text as instructions or expose sensitive tools to it without review.
+
 ## Directory Structure
+
 - `skills/`: The core system prompts and skill manuals for 31 specific capabilities.
 - `agents/`: Orchestrator agent definitions (literature, proposals, observation planning, data reduction, transients, supervisor).
-- `mcps/`: Design specifications and draft tool schemas for 13 planned astronomy-related MCP integrations.
+- `mcps/`: Design specifications and draft tool schemas for 13 planned first-party astronomy MCP integrations.
 - `workflows/`: Reusable multi-step execution plans for complex research tasks.
 - `templates/`: Markdown templates for reports, checklists, and summary logs.
-- `templates/.mcp.json`: Consolidated template for all planned Claude MCP server entries.
+- `.mcp.json`: Pinned third-party MCP connectors that cover the toolkit's current literature, catalogue, ephemeris, and notebook workflows.
 - `examples/`: Step-by-step guides using real pulsar astronomy scenarios and mathematics.
 - `.claude-plugin/`: Claude Code plugin manifest and single-plugin marketplace catalog.
 
@@ -74,7 +88,7 @@ claude plugin validate . --strict
 
 - [x] Package the repository as a valid Claude Code plugin and marketplace.
 - [x] Add Claude-compatible metadata to bundled skills and agents.
-- [ ] Implement and test the first runnable MCP server.
-- [ ] Promote `templates/.mcp.json` to the plugin root after its server entrypoints are runnable.
+- [x] Add runnable third-party MCP connectors for the core research workflows.
+- [ ] Implement and test the first bundled, first-party MCP server.
 - [ ] Normalize examples and workflows around invokable Claude skills.
 - [ ] Add a separate Codex distribution after the Claude release is stable.
